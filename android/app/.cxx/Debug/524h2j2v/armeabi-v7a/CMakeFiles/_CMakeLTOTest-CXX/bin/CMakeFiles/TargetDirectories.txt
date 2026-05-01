@@ -1,0 +1,4 @@
+D:/renatalApp/android/app/.cxx/Debug/524h2j2v/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+D:/renatalApp/android/app/.cxx/Debug/524h2j2v/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+D:/renatalApp/android/app/.cxx/Debug/524h2j2v/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+D:/renatalApp/android/app/.cxx/Debug/524h2j2v/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
